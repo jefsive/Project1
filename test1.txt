@@ -3,6 +3,7 @@
 
 private void buttonNo_MouseEnter(object sender, EventArgs e)
 {
+    // Телепортируем кнопку в случайное место в пределах формы
     Random rnd = new Random();
     buttonNo.Left = rnd.Next(this.Width - 2 * buttonNo.Width);
     buttonNo.Top = rnd.Next(this.Height - 2 * buttonNo.Height);
