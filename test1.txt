@@ -1,1 +1,9 @@
 селин сергей
+
+
+private void buttonNo_MouseEnter(object sender, EventArgs e)
+{
+    Random rnd = new Random();
+    buttonNo.Left = rnd.Next(this.Width - 2 * buttonNo.Width);
+    buttonNo.Top = rnd.Next(this.Height - 2 * buttonNo.Height);
+}
